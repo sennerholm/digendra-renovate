@@ -13,7 +13,7 @@ ext {
     // renovatem depname=org.owasp.esapi:esapi
     ESAPI_VERSION = "2.2.0.0"
     // renovatem depname=org.apache.httpcomponents:httpclient
-    APACHE_HTTP_CLIENT_VERSION = "4.5.13"
+    APACHE_HTTP_CLIENT_VERSION = "4.5.14"
     // renovatem depname=org.apache.httpcomponents:httpcore
     APACHE_HTTP_CORE_VERSION = "4.4.11"
     // renovatem depname=org.apache.directory.shared:shared-ldap
