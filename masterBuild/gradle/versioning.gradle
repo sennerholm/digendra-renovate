@@ -160,7 +160,7 @@ ext {
     // renovatem depname=javax.persistence:javax.persistence-api
     JPA_VERSION = "2.2"
     // renovatem depname=com.jayway.jsonpath:json-path
-    JSON_PATH_VERSION = "2.2.0"
+    JSON_PATH_VERSION = "2.10.0"
     // renovatem depname=javax.servlet.jsp:jsp-api
     JSP_API_VERSION = "2.1"
     // renovatem depname=org.jsoup:jsoup
