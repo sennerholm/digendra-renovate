@@ -80,7 +80,7 @@ ext {
     // renovatem depname=javax.faces:javax.faces-api
     FACES_API_VERSION= "2.3"
     // renovatem depname=com.google.zxing:javase
-    GOOGLE_ZXING_VERSION = "3.3.3"
+    GOOGLE_ZXING_VERSION = "3.5.4"
     // renovatem depname=com.icegreen:greenmail
     GREENMAIL_VERSION = "1.6.0"
     // renovatem depname=org.codehaus.groovy:groovy-jsr223
